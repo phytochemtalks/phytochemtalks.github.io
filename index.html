@@ -23,10 +23,11 @@
 					<nav id="nav">
 						<ul>
 							<li>
-								<a href="#">Sponsoring Societies</a>
+								<a href="#">Societies of Relevance</a>
 								<ul>
 									<li><a href="https://cms.botany.org/home.html">Botanical Society of America</a></li>
 									<li><a href="https://psna-online.org/">Phytochemical Society of North America</a></li>
+									<li><a href="https://chemecol.org/">International Society of Chemical Ecology</a></li>
 								</ul>
 							</li>
 							<li><a href="https://groups.google.com/g/phytochemtalks">Register on Google Groups</a></li>
@@ -57,11 +58,12 @@
 						<div class="col-8 col-12-medium imp-medium">
 							<section id="content">
 								<h2>A virtual seminar series for the phytochemistry community.</h2>
-								<p>Talks at 12pm EST every other Friday.</p>
-								<p>Organized by: Lars Kruse (University of British Columbia, Canada), Gaurav Moghe (Cornell University, USA), Swathi Nadakuduti (University of Florida, Gainesville), Thu-Thuy Dang (University of British Columbia, Okanagan)</p>
+								<p>Talks at 12pm EST every other Friday in Fall and Spring - 80+ speakers since Fall 2021</p>
+								<p>Organized by: Lars Kruse (Concordia University, Canada), Gaurav Moghe (Cornell University, USA), Swathi Nadakuduti (University of Florida, Gainesville), Thu-Thuy Dang (University of British Columbia, Okanagan)</p>
 							</section>
 						</div>
 						<div class="button-container">
+							<a href="#lineup-2627" class="button icon solid fa-arrow-circle-right">Fall 2026 Lineup</a>
 							<a href="#lineup-2526" class="button icon solid fa-arrow-circle-right">Fall 2025 / Spring 2026 Lineup</a>
 							<a href="#lineup-2425" class="button icon solid fa-arrow-circle-right">Fall 2024 / Spring 2025 Lineup</a>
 							<a href="#lineup-2324" class="button icon solid fa-arrow-circle-right">Fall 2023 / Spring 2024 Lineup</a>
@@ -73,6 +75,9 @@
 
 			<div id="features-wrapper">
 				<div class="container">
+					<h2 id="lineup-2627" style="text-align: center; margin-top: 2em;">Fall 2026 Lineup</h2>
+					<div id="lineup-2026-container" class="row"></div>
+					<hr/>
 					<h2 id="lineup-2526" style="text-align: center; margin-top: 2em;">Fall 2025 / Spring 2026 Lineup</h2>
 					<div id="lineup-2025-container" class="row"></div>
 					<hr/>
@@ -94,7 +99,7 @@
 							<section class="widget links">
 								<h3>Organizing Committee</h3>
 								<ul class="style2">
-									<li>Lars Kruse (U. British Columbia)</li>
+									<li>Lars Kruse (Concordia University)</li>
 									<li>Gaurav Moghe (Cornell University)</li>
 									<li>Swathi Nadakuduti (University of Florida)</li>
 									<li>Thu-Thuy Dang (U. British Columbia)</li>
@@ -134,9 +139,82 @@
 // 4. To EDIT a speaker, just change the text in the quotes for that speaker.
 // 5. To use a BLANK image, use "images/speakers/placeholder.jpg".
 // 6. The `lineup` property determines which section the speaker appears in. Use one of these:
-//    '2025', '2024', '2023', 'spring2023'
+//    '2026', '2025', '2024', '2023', 'spring2023'
 
 const speakerData = [
+	// =========== FALL 2026  LINEUP ===========
+	{
+		name: "Jamie Blum",
+		title: "Assistant Professor",
+		university: "Salk Institute",
+		date: "September 11, 2026",
+		talk: "From Protein to Plate: Dietary Context Directs Intestinal Immune Responses",
+		website: "https://www.salk.edu/scientist/jamie-blum/",
+		image: "images/speakers/jblum.png",
+		lineup: "2026"
+	},
+	{
+		name: "Dale Forrister",
+		title: "Postdoctoral Associate, Sedio Lab",
+		university: "University of Texas - Austin",
+		date: "September 25, 2026",
+		talk: "Toxicity and Trade-offs: Tropical Tree Defenses Across Growth-Survival Strategies, Rainfall and Nutrient Gradients in Panama’s Forests",
+		website: "https://dale-forrister.github.io/",
+		image: "images/speakers/dforrister.png",
+		lineup: "2026"
+	},
+	{
+		name: "Blaise Kimbadi Lombe",
+		title: "Postdoctoral Associate, O'Connor Lab",
+		university: "Max Plank Institute for Chemical Ecology",
+		date: "October 9, 2026",
+		talk: "[TBA]",
+		website: "https://scholar.google.com/citations?user=E2VxfE8AAAAJ&hl=fr",
+		image: "images/speakers/blombe.jpeg",
+		lineup: "2026"
+	},
+	{
+		name: "Pam Soltis",
+		title: "Museum Faculty, Distinguished Professor & Curator",
+		university: "University of Florida",
+		date: "October 23, 2026",
+		talk: "[TBA] Speaker is a distinguished professor on plant evolution",
+		website: "https://en.wikipedia.org/wiki/Pamela_S._Soltis",
+		image: "images/speakers/psoltis.png",
+		lineup: "2026"
+	},
+	{
+		name: "Paola Rubiano-Buitrago",
+		title: "Postdoctoral Associate",
+		university: "University of Toronto",
+		date: "November 6, 2026",
+		talk: "[TBA] Speaker works on milkweed-monarch butterly biochemistry",
+		website: "https://scholar.google.com/citations?user=7LEQ9GoAAAAJ&hl=es",
+		image: "images/speakers/pbuitrago.png",
+		lineup: "2026"
+	},
+	{
+		name: "Cătălin Voiniciuc",
+		title: "Associate Professor",
+		university: "University of Florida",
+		date: "November 20, 2026",
+		talk: "Engineering Proteins to See and Shape Plant Cell Wall Polysaccharides",
+		website: "https://www.designerglycans.com/",
+		image: "images/speakers/cvoiniciuc.jpeg",
+		lineup: "2026"
+	},
+	{
+		name: "Adam Jozwiak",
+		title: "Assistant Professor",
+		university: "University of California - Riverside",
+		date: "December 4, 2026",
+		talk: "How Quinoa Makes an Insect Molting Hormone",
+		website: "https://www.jozwiaklab.com/",
+		image: "images/speakers/ajozwiak.png",
+		lineup: "2026"
+	},
+	
+	
 	// =========== FALL 2025 / SPRING 2026 LINEUP ===========
 	{
 		name: "Lucas Busta",
